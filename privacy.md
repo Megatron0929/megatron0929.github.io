@@ -21,3 +21,12 @@ The tool's use of information received from Google APIs follows the Google API S
 ## Removing access
 
 The owner can remove the tool's access at any time in their Google Account, under Security, then Third-party apps with account access.
+
+
+## YouTube API Services
+
+This tool uses YouTube API Services. By using it, its user agrees to the YouTube Terms of Service (https://www.youtube.com/t/terms). Google's handling of data is described in the Google Privacy Policy (https://policies.google.com/privacy).
+
+## Deleting data
+
+The tool keeps no copy of YouTube data beyond the sign-in token and the owner's own video records on the owner's computer. Revoking access at https://security.google.com/settings/security/permissions stops all access, and the owner deletes the local token at the same time.
